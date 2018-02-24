@@ -9,7 +9,7 @@ La aplicación, de forma interna, realiza lo siguiente:
 2. Al desconectar cualquier dispositivo USB, una segunda regla udev lanza el script [`usbdevgone.sh`](https://github.com/AlmuHS/Pendrive_Reminder/blob/master/aux_scripts/usbdevgone.sh). Este script busca el identificador del dispositivo dentro del fichero testigo y, en caso de existir, lo borra. Si, después de borrar el identificador, el fichero testigo se queda vacío, borra el fichero.
 
 3. Si el usuario pulsa el botón de apagar mientras el pendrive está conectado, una regla polkit bloqueará el apagado.
-Para conseguir esto, se procederá de dos maneras diferentes, según la versión de polkit existente en el sistema
+Para conseguir esto, se procederá de dos maneras diferentes, según la versión de polkit existente en el sistema:
 
     - Si la versión de polkit es igual o posterior a la 0.106, el instalador añadirá una fichero de reglas en formato javascript, al directorio de polkit. La función asociada a dicha regla polkit llamará a un script, que indicará si el fichero testigo existe en el sistema. Si el script indica que el fichero existe, se enviará una notificación el usuario (en desarrollo) y se deniegará el apagado. En caso contrario, se autorizará el apagado
 
