@@ -15,4 +15,4 @@ Para conseguir esto, se procederá de dos maneras diferentes, según la versión
 
     - Si la versión de polkit es menor a la 0.106, serán los propios scripts `usbdevinserted.sh` y `usbdevgone.sh` los que añadirán o eliminarán un fichero de autorización (en formato pkla) en el directorio de polkit. El script `usbdevinserted.sh`, al conectarse un pendrive, comprobará si ese fichero de autorización existe y, en caso contrario, lo añadirá para activar el bloqueo. El script `usbdevgone.sh`, al desconectarse un dispositivo usb, en caso de haberse borrado el fichero testigo, eliminará el fichero de autorización para desactivar el bloqueo  
 
-
+4. Al desconectar el pendrive, la opción de "apagar" volverá al menú de apagado
