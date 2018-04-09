@@ -6,3 +6,4 @@
    - Si el usuario inicia el entorno de escritorio con `startx`, la aplicación no funcionará
 
 - Udev solo puede detectar la conexión del pendrive si esta se produce DESPUÉS del inicio de sesión 
+- La notificación al abrir el menú de apagado. solo está disponible en aquellas distribuciones con versión de polkit >= 0.106
