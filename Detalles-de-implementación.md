@@ -52,8 +52,14 @@
       polkit ejecuta los scripts con un usuario limitado llamado `polkitd`. Este usuario no tiene capacidad de ejecutar comandos como otro usuario diferente al suyo.
 
       Por esta razón, no podemos mostrar las notificaciones con `notify-send` directamente, como hacemos con udev.
-     Para resolver esto, vamos a utilizar DBus. 
+      Para resolver esto, vamos a utilizar DBus. 
 
       DBus es otro subsistema de GNU/Linux, que permite establecer canales de comunicación entre diferentes procesos.
      En nuestro caso lo utilizaremos para envíar una señal, desde un script lanzado por polkit, a una aplicación cliente lanzada por el usuario que, al recibirla, mostrará la notificación por pantalla.
+
+      Para lanzar la señal usaremos el comando `dbus-send`, con el cual enviaremos la señal por un canal llamado `org.preminder`, el cual será escuchando por el cliente.
+
+      El comando resultante será:
+
+      `dbus-send --system /org/preminder org.preminder.App`
     
