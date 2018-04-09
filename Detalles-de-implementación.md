@@ -57,7 +57,9 @@
       DBus es otro subsistema de GNU/Linux, que permite establecer canales de comunicación entre diferentes procesos.
      En nuestro caso lo utilizaremos para envíar una señal, desde un script lanzado por polkit, a una aplicación cliente lanzada por el usuario que, al recibirla, mostrará la notificación por pantalla.
 
-      Para lanzar la señal usaremos el comando `dbus-send`, con el cual enviaremos la señal por un canal llamado `org.preminder`, el cual será escuchando por el cliente.
+      Para lanzar la señal usaremos el comando `dbus-send`, con el cual enviaremos la señal por un canal llamado `org.preminder`, el cual será escuchando por el cliente. 
+
+      DBus tiene dos tipos de canales: "session", para conectar procesos de la misma sesión de usuario; y "system", para conectar procesos a nivel de sistema. En nuestro caso, el script de polkit se ejecuta desde fuera de la sesión de usuario, así que nuestro canal será de tipo "system"
 
       El comando resultante será:
 
