@@ -19,9 +19,14 @@
      - pygobject
    - at
 
-Aquí podéis encontrar los comandos a ejecutar en diferentes distribuciones:
+   Aquí podéis encontrar los comandos a ejecutar en diferentes distribuciones:
 
-[Instalación](https://github.com/AlmuHS/Pendrive_Reminder#instalaci%C3%B3n)
+   [Instalación](https://github.com/AlmuHS/Pendrive_Reminder#instalaci%C3%B3n)
+
+   Tras la instalación de `at`, puede ser necesario iniciar el servicio manualmente.
+   Se puede iniciar con el siguiente comando:
+
+      sudo service atd start
 
 - **Instalación de la herramienta**
 
