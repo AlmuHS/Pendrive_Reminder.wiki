@@ -12,7 +12,7 @@ Para generar una nueva traducción el proceso es simple:
 
    - **Proceso manual**: 
 
-      1. Copiar el fichero ([`messages.pot`](https://github.com/AlmuHS/Pendrive_Reminder/blob/master/messages.pot))`, con el nombre de `preminder.po` dentro del directorio
+      1. Copiar el fichero ([`messages.pot`](https://github.com/AlmuHS/Pendrive_Reminder/blob/master/messages.pot)), con el nombre de `preminder.po` dentro del directorio
 
       2. Abrir el fichero `preminder.po` con un editor de texto, y escribir las traducciones de las frases en el campo marcado con la etiqueta `msgstr`. Guardar los cambios.
 
