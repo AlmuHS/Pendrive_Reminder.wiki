@@ -26,7 +26,7 @@ Para generar una nueva traducción el proceso es simple:
       2. Abrir el fichero `messages.pot` con `poedit`
       3. Pulsar en "crear una traducción nueva", y seleccionar el idioma en el listado. Este además te permitirá obtener el código correspondiente a dicho idioma, que lo podrás comparar con el de tu directorio
       4. Seleccionar la frase a traducir, y escribir su traducción en el cuadro situado en la parte inferior de la pantalla. Repetir el proceso con el resto de frases
-      5. Pulsar en "guardar", y guardarlo con el nombre `preminder.po` en el directorio `LC_MESSAGES` previamente creado
+      5. Pulsar en "guardar", y guardarlo con el nombre `preminder.po` en el directorio `LC_MESSAGES` previamente creado. Al guardarlo, también se generará el fichero `preminder.mo`
 
 ¡¡Y listo!! ¡¡Ya tenemos nuestra traducción!!
 
