@@ -31,5 +31,5 @@ Para generar una nueva traducción el proceso es simple:
 ¡¡Y listo!! ¡¡Ya tenemos nuestra traducción!!
 
 
-      
+ 
 
