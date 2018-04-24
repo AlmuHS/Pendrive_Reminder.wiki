@@ -22,3 +22,12 @@ Seguiremos los siguientes pasos:
        pkaction --version
 
    Debería aparecer la versión 0.114
+6. Eliminamos el repositorio experimental, para evitar conflictos. Volvemos al fichero `/etc/apt/sources.list`, y eliminamos la línea
+
+       deb http://deb.debian.org/debian experimental main
+
+
+Con esto ya tendremos la versión 0.114 instalada en Debian. Si queremos activar todas las funcionalidades de Pendrive Reminder para esta versión de polkit, solo tenemos que irnos al directorio de instalación, y reinstalar la herramienta con:
+
+    sudo ./uninstaller.sh
+    sudo ./installer.sh
