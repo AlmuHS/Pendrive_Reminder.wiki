@@ -51,7 +51,7 @@ Para conseguir esto, se procederá de dos maneras diferentes, según la versión
                - Si el script devuelve 0, continúa el bloque try, que autoriza el apagado
                - Si el script devuelve 1, salta al bloque catch
              - En el bloque catch:
-                 - Llama al script `send_notify-sh`, que enviará la señal al cliente dbus
+                 - Llama al script `send_notify.sh`, que enviará la señal al cliente dbus
                      - El cliente dbus recibe la señal y muestra la notificación por pantalla
                  - Deniega la autorización del apagado
                
